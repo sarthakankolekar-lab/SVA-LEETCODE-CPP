@@ -34,7 +34,7 @@ int main() {
 
     vector<int> result = obj.twosum(nums, target);   
 
-    cout << result[0] << result[1];
+    cout << result[0] << " " << result[1];
 
     return 0;
 }
