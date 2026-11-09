@@ -1,0 +1,58 @@
+Test Case 1 - Normal Addition
+3
+2 4 3
+3
+5 6 4
+
+Expected Output:
+7 0 8
+
+
+Test Case 2 - Zero Addition
+1
+0
+1
+0
+
+Expected Output:
+0
+
+
+Test Case 3 - Different Length + Final Carry
+7
+9 9 9 9 9 9 9
+4
+9 9 9 9
+
+Expected Output:
+8 9 9 9 0 0 0 1
+
+
+Test Case 4 - Different Lengths
+2
+1 8
+1
+0
+
+Expected Output:
+1 8
+
+
+Test Case 5 - Final Carry
+1
+9
+1
+1
+
+Expected Output:
+0 1
+
+
+Test Case 6 - Multiple Digits
+3
+1 2 3
+1
+9
+
+Expected Output:
+0 3 3
