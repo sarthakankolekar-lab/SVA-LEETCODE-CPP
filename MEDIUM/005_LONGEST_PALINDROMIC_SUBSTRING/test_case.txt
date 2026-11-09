@@ -1,0 +1,47 @@
+Test Case 1:
+Input:
+babad
+Expected Output:
+bab
+
+Test Case 2:
+Input:
+cbbd
+Expected Output:
+bb
+
+Test Case 3:
+Input:
+a
+Expected Output:
+a
+
+Test Case 4:
+Input:
+aaaa
+Expected Output:
+aaaa
+
+Test Case 5:
+Input:
+abc
+Expected Output:
+a
+
+Test Case 6:
+Input:
+racecar
+Expected Output:
+racecar
+
+Test Case 7:
+Input:
+abccba
+Expected Output:
+abccba
+
+Test Case 8:
+Input:
+ac
+Expected Output:
+a
