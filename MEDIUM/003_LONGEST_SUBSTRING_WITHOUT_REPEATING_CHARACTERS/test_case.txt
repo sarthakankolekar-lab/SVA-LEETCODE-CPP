@@ -1,0 +1,39 @@
+Test Case 1:
+Input: abcabcbb
+Expected Output: 3
+
+Test Case 2:
+Input: bbbbb
+Expected Output: 1
+
+Test Case 3:
+Input: pwwkew
+Expected Output: 3
+
+Test Case 4:
+Input: abcdef
+Expected Output: 6
+
+Test Case 5:
+Input: dvdf
+Expected Output: 3
+
+Test Case 6:
+Input: aab
+Expected Output: 2
+
+Test Case 7:
+Input: abba
+Expected Output: 2
+
+Test Case 8:
+Input: ""
+Expected Output: 0
+
+Test Case 9:
+Input: a b
+Expected Output: 3
+
+Test Case 10:
+Input: a!@a
+Expected Output: 3
