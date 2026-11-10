@@ -1,0 +1,48 @@
+
+Test Case 1:
+Input:
+PAYPALISHIRING 3
+Expected Output:
+PAHNAPLSIIGYIR
+
+Test Case 2:
+Input:
+PAYPALISHIRING 4
+Expected Output:
+PINALSIGYAHRPI
+
+Test Case 3:
+Input:
+A 1
+Expected Output:
+A
+
+Test Case 4:
+Input:
+AB 1
+Expected Output:
+AB
+
+Test Case 5:
+Input:
+ABCDE 4
+Expected Output:
+ABCED
+
+Test Case 6:
+Input:
+ABCDEFGH 3
+Expected Output:
+AEBDFHCG
+
+Test Case 7:
+Input:
+ABCDEFGHIJKLM 4
+Expected Output:
+AGMBFHLCEIKDJ
+
+Test Case 8:
+Input:
+ABC 5
+Expected Output:
+ABC
