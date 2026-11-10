@@ -1,0 +1,47 @@
+
+# Basic Test Cases
+Input: 123
+Expected Output: 321
+
+Input: -123
+Expected Output: -321
+
+Input: 120
+Expected Output: 21
+
+Input: 0
+Expected Output: 0
+
+# Zero Handling
+Input: 100
+Expected Output: 1
+
+Input: 10020
+Expected Output: 2001
+
+# Overflow Test Cases
+Input: 1534236469
+Expected Output: 0
+
+Input: 2147483647
+Expected Output: 0
+
+Input: -2147483648
+Expected Output: 0
+
+# Boundary Test Cases
+Input: 1463847412
+Expected Output: 2147483641
+
+Input: -1463847412
+Expected Output: -2147483641
+
+Input: 1563847412
+Expected Output: 0
+
+# Single Digit
+Input: 7
+Expected Output: 7
+
+Input: -5
+Expected Output: -5
