@@ -1,0 +1,99 @@
+# Test Cases – 8. String to Integer (atoi)
+
+## Basic Test Cases
+
+Input: "42"
+Expected Output: 42
+
+Input: "-42"
+Expected Output: -42
+
+Input: "+42"
+Expected Output: 42
+
+Input: "0"
+Expected Output: 0
+
+## Whitespace Test Cases
+
+Input: "   42"
+Expected Output: 42
+
+Input: "   -42"
+Expected Output: -42
+
+Input: "   +42"
+Expected Output: 42
+
+Input: "   "
+Expected Output: 0
+
+## Non-Digit Character Test Cases
+
+Input: "1337c0d3"
+Expected Output: 1337
+
+Input: "4193 with words"
+Expected Output: 4193
+
+Input: "words and 987"
+Expected Output: 0
+
+Input: "0-1"
+Expected Output: 0
+
+Input: "42.5"
+Expected Output: 42
+
+## Leading Zero Test Cases
+
+Input: "000123"
+Expected Output: 123
+
+Input: "-000123"
+Expected Output: -123
+
+Input: "+000123"
+Expected Output: 123
+
+## Sign Test Cases
+
+Input: "--42"
+Expected Output: 0
+
+Input: "++42"
+Expected Output: 0
+
+Input: "+-42"
+Expected Output: 0
+
+Input: "-"
+Expected Output: 0
+
+Input: "+"
+Expected Output: 0
+
+## Integer Overflow Test Cases
+
+Input: "2147483647"
+Expected Output: 2147483647
+
+Input: "2147483648"
+Expected Output: 2147483647
+
+Input: "2147483649"
+Expected Output: 2147483647
+
+Input: "-2147483648"
+Expected Output: -2147483648
+
+Input: "-2147483649"
+Expected Output: -2147483648
+
+Input: "-2147483650"
+Expected Output: -2147483648
+
+## Empty String Test Case
+
+Input: ""
+Expected Output: 0

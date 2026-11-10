@@ -15,7 +15,9 @@ public:
                 continue;
             }
             isZero = true;
-            if (num > INT_MAX / 10 || num < INT_MIN / 10) {
+            if (num > INT_MAX / 10 || num < INT_MIN / 10 ||
+                (num == INT_MAX / 10 && temp > 7) ||
+                (num == INT_MIN / 10 && temp < -8)) {
                 return 0;
             }
             num = num * 10 + temp;
