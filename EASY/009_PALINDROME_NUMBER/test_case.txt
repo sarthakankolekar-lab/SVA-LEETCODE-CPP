@@ -1,0 +1,40 @@
+
+Test Case 1:
+Input: 121
+Expected Output: 1
+Explanation: Number is a palindrome.
+
+Test Case 2:
+Input: -121
+Expected Output: 0
+Explanation: Negative number is not a palindrome.
+
+Test Case 3:
+Input: 10
+Expected Output: 0
+Explanation: Reversed number is 01.
+
+Test Case 4:
+Input: 0
+Expected Output: 1
+Explanation: Single-digit number is a palindrome.
+
+Test Case 5:
+Input: 1221
+Expected Output: 1
+Explanation: Number reads the same forward and backward.
+
+Test Case 6:
+Input: 123
+Expected Output: 0
+Explanation: Reversed number is 321.
+
+Test Case 7:
+Input: 2147447412
+Expected Output: 1
+Explanation: Number is a palindrome.
+
+Test Case 8:
+Input: 2147483647
+Expected Output: 0
+Explanation: Number is not a palindrome.
