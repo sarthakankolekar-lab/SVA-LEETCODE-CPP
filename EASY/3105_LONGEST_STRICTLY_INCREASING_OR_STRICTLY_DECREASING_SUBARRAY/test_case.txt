@@ -1,0 +1,70 @@
+
+# Test Case 1: Example 1
+Input:
+5
+1 4 3 3 2
+Expected Output:
+2
+
+# Test Case 2: All elements equal
+Input:
+4
+3 3 3 3
+Expected Output:
+1
+
+# Test Case 3: Completely decreasing
+Input:
+3
+3 2 1
+Expected Output:
+3
+
+# Test Case 4: Completely increasing
+Input:
+5
+1 2 3 4 5
+Expected Output:
+5
+
+# Test Case 5: Single element
+Input:
+1
+10
+Expected Output:
+1
+
+# Test Case 6: Strictly increasing followed by decreasing
+Input:
+6
+1 2 3 2 1 0
+Expected Output:
+4
+
+# Test Case 7: Alternating elements
+Input:
+6
+1 5 2 6 3 7
+Expected Output:
+2
+
+# Test Case 8: Duplicate elements in between
+Input:
+6
+1 2 2 3 4 5
+Expected Output:
+3
+
+# Test Case 9: Decreasing followed by increasing
+Input:
+5
+5 4 3 4 5
+Expected Output:
+3
+
+# Test Case 10: Maximum constraint
+Input:
+10
+50 49 48 47 46 45 44 43 42 41
+Expected Output:
+10
