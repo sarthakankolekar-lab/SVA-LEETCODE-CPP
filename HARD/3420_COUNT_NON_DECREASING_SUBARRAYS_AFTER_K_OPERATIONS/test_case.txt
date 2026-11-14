@@ -1,0 +1,49 @@
+
+Test Case 1:
+Input:
+6
+6 3 1 2 4 4
+7
+
+Expected Output:
+17
+
+
+Test Case 2:
+Input:
+4
+3 1 5 2
+3
+
+Expected Output:
+8
+
+
+Test Case 3:
+Input:
+3
+5 2 1
+2
+
+Expected Output:
+4
+
+
+Test Case 4:
+Input:
+3
+1 2 3
+0
+
+Expected Output:
+6
+
+
+Test Case 5:
+Input:
+1
+10
+0
+
+Expected Output:
+1
