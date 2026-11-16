@@ -1,0 +1,42 @@
+
+Input:
+11111222223
+3
+Expected Output:
+135
+
+Input:
+00000000
+3
+Expected Output:
+000
+
+Input:
+123
+3
+Expected Output:
+123
+
+Input:
+1234567
+2
+Expected Output:
+37
+
+Input:
+12345
+2
+Expected Output:
+69
+
+Input:
+99
+2
+Expected Output:
+99
+
+Input:
+123456789
+3
+Expected Output:
+369
