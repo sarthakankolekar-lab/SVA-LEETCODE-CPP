@@ -1,0 +1,30 @@
+
+Input: s = "aaabbb"
+Output: true
+
+Input: s = "abab"
+Output: false
+
+Input: s = "bbb"
+Output: true
+
+Input: s = "aaa"
+Output: true
+
+Input: s = "ba"
+Output: false
+
+Input: s = "a"
+Output: true
+
+Input: s = "b"
+Output: true
+
+Input: s = "aabbab"
+Output: false
+
+Input: s = "ab"
+Output: true
+
+Input: s = "bbaaa"
+Output: false
