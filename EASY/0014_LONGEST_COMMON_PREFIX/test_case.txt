@@ -1,0 +1,89 @@
+
+Test Case 1:
+Input:
+3
+flower
+flow
+flight
+Output:
+fl
+
+Test Case 2:
+Input:
+3
+dog
+racecar
+car
+Output:
+
+
+Test Case 3:
+Input:
+4
+car
+carbon
+card
+care
+Output:
+car
+
+Test Case 4:
+Input:
+4
+abc
+abcd
+ab
+abcdef
+Output:
+ab
+
+Test Case 5:
+Input:
+4
+interview
+internet
+internal
+into
+Output:
+int
+
+Test Case 6:
+Input:
+1
+apple
+Output:
+apple
+
+Test Case 7:
+Input:
+3
+same
+same
+same
+Output:
+same
+
+Test Case 8:
+Input:
+3
+abc
+ab
+xyz
+Output:
+
+Test Case 9:
+Input:
+3
+a
+ab
+abc
+Output:
+a
+
+Test Case 10:
+Input:
+2
+hello
+hell
+Output:
+hell
